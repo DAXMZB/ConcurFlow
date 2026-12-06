@@ -1,0 +1,14 @@
+
+# CMake build output
+build/
+
+# macOS system files
+.DS_Store
+
+# IDE local configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.tmp
